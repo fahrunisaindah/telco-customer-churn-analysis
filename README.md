@@ -157,7 +157,7 @@ The documentation contains the detailed methodology, data quality results, explo
 
 1. Create a dedicated PostgreSQL database for this project and open it in DBeaver.
 2. Set up the `raw`, `cleaned`, and `analytics` schemas and raw staging table using `01_dataset_setup.sql`.
-3. Update the CSV path to a location accessible to your PostgreSQL server and import `data/raw/customer_churn_analysis.csv` once using `02_data_import.sql`. The original setup script also contains a table reset and import example; do not execute that example a second time.
+3. Update the CSV file path in `02_data_import.sql` and run the script to import and validate the dataset.
 4. Run scripts `03_data_understanding.sql` through `07_dashboard_views.sql` in order. Review the outputs and validation checks after each stage.
 5. Export `analytics.vw_customer_churn_dashboard` as a CSV and connect Tableau to the exported analytical data, or use the published interactive dashboard.
 
